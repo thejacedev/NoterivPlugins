@@ -1,0 +1,4 @@
+.build/
+vendor/pmd.wasm
+vendor/pmd.wasm.sha256
+vendor/fonts/*.ttf

@@ -1,0 +1,13 @@
+@page { @bottom-center { content: counter(page) " / " counter(pages); font-size: 9pt; color: #666; } }
+
+body { font-family: "Noto Serif"; font-size: 10.5pt; line-height: 1.45; }
+h2 { border-bottom: 0.5pt solid #999; padding-bottom: 2pt; }
+blockquote { color: #444; border-inline-start: 2pt solid #bbb; padding-inline-start: 10pt; margin-inline-start: 0; }
+note { border-inline-start: 2pt solid #2e6e5a; padding: 6pt 10pt; background-color: #eef5f2; }
+note.warning, note.caution { border-inline-start: 2pt solid #a4372d; background-color: #f8eeec; }
+footnote { font-size: 0.9em; }
+a { color: #1a4f8b; }
+th { border-bottom: 0.75pt solid #333; }
+td { border-bottom: 0.5pt solid #ccc; }
+pre, code { font-family: "Noto Sans Mono"; font-size: 0.9em; font-weight: 400; font-style: normal; }
+pre { background-color: #f3f3f0; padding: 6pt 8pt; line-height: 1.3; }

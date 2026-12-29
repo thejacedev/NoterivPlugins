@@ -1,0 +1,10 @@
+{
+  "name": "noteriv-portable-markdown",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Plugin Portable Markdown hors ligne pour Noteriv",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node build.js && node --test tests/test.js"
+  }
+}

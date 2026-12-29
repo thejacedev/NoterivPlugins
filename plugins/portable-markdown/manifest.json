@@ -1,0 +1,8 @@
+{
+  "id": "portable-markdown",
+  "name": "Portable Markdown",
+  "version": "0.4.0",
+  "description": "Edit PMD files in a compact sidebar panel, apply CSS styles, convert Markdown notes to PMD, validate with the official offline WebAssembly engine, preview SVG pages, and export PDF. Requires Noteriv desktop v2.4.8+.",
+  "author": "Christian Simon",
+  "main": "main.js"
+}

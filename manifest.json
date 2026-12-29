@@ -28,6 +28,14 @@
       "author": "chsimon",
       "version": "0.7.0",
       "dir": "plugins/deck-review"
+    },
+    {
+      "id": "portable-markdown",
+      "name": "Portable Markdown",
+      "description": "Edit PMD files in a compact sidebar panel, apply CSS styles, convert Markdown notes to PMD, validate with the official offline WebAssembly engine, preview SVG pages, and export PDF. Requires Noteriv desktop v2.4.8+.",
+      "author": "chsimon",
+      "version": "0.4.0",
+      "dir": "plugins/portable-markdown"
     }
   ]
 }
